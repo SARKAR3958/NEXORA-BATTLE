@@ -353,7 +353,7 @@
                 <div class="hero-content">
                     <div class="hero-badge"><i class="bi bi-crosshair"></i>🇵🇰 PK BEST TOURNAMENT APP</div>
                     <h1>NEXORA BATTLE</h1>
-                    <p>Start Your Battle Today</p>
+                    <p>Start Your Battle Today Download Now</p>
                     
                     <div class="btn-box">
                         <a href="https://github.com/SARKAR3958/NEXORA-BATTLE/releases/download/1.0.3/NEXORA_BATTLE_NEW.apk" download="NEXORA_BATTLE_NEW.apk" class="btn-premium shimmer-btn">
@@ -385,17 +385,17 @@
         <section class="stats-bento">
             <div class="stat-card reveal">
                 <i class="bi bi-cloud-download"></i>
-                <h2 class="counter" data-target="458">0</h2>
+                <h2 class="counter" data-target="712">0</h2>
                 <p>Total Downloads</p>
             </div>
             <div class="stat-card reveal">
                 <i class="bi bi-person-bounding-box"></i>
-                <h2 class="counter" data-target="213">0</h2>
+                <h2 class="counter" data-target="589">0</h2>
                 <p>Active Players</p>
             </div>
             <div class="stat-card reveal">
                 <i class="bi bi-shield-check"></i>
-                <h2 class="counter" data-target="843">0</h2>
+                <h2 class="counter" data-target="1243">0</h2>
                 <p>Matches Won</p>
             </div>
         </section>
@@ -458,11 +458,6 @@
                 <a href="https://youtube.com/@nexorabattle1?si=hLbKLoIPR8XSdqEE" target="_blank" class="social-btn btn-yt">
                     <i class="bi bi-youtube"></i> SUBSCRIBE YOUTUBE
                 </a>
-                
-                <!-- Dynamic Contact Developer Button -->
-                <a href="https://wa.me/923303511352" target="_blank" class="social-btn btn-custom" id="dynamicDevBtn">
-                    <i class="bi bi-chat-dots-fill"></i> <span>CONTACT DEVELOPER</span>
-                </a>
             </div>
         </section>
     </main>
@@ -479,7 +474,7 @@
     <!-- Footer -->
     <footer>
         <span class="motivation-text">Dominate The Arena Today</span>
-        <span class="footer-copy">DESIGNED BY <span>NEXORA SYSTEM</span> | &copy; 2026</span>
+        <span class="footer-copy">DESIGNED BY <span>N-B DEVELOPERS</span> | &copy; 2026</span>
     </footer>
 
     <!-- High-Performance Logic Scripts -->
@@ -501,36 +496,6 @@
             idx = (idx + 1) % 8;
             slider.style.transform = `translate3d(-${idx * 100}%, 0, 0)`;
         }, 3000);
-
-        // Dynamic Developer Button text change
-        const devBtn = document.getElementById('dynamicDevBtn');
-        const devBtnText = devBtn.querySelector('span');
-        const devIcon = devBtn.querySelector('i');
-        const options = [
-            { text: "CONTACT DEVELOPER", icon: "bi-chat-dots-fill", alt: false },
-            { text: "WANT YOUR OWN APP?", icon: "bi-magic", alt: true }
-        ];
-        let labelIdx = 0;
-        
-        setInterval(() => {
-            labelIdx = (labelIdx + 1) % options.length;
-            devBtnText.style.transition = 'opacity 0.3s';
-            devIcon.style.transition = 'opacity 0.3s';
-            devBtnText.style.opacity = 0;
-            devIcon.style.opacity = 0;
-            
-            setTimeout(() => {
-                devBtnText.innerText = options[labelIdx].text;
-                devIcon.className = `bi ${options[labelIdx].icon}`;
-                if(options[labelIdx].alt) {
-                    devBtn.classList.add('alt-style');
-                } else {
-                    devBtn.classList.remove('alt-style');
-                }
-                devBtnText.style.opacity = 1;
-                devIcon.style.opacity = 1;
-            }, 300);
-        }, 4000);
 
         // Performant Scroll Reveal Setup
         const observerOptions = { threshold: 0.1, rootMargin: "0px 0px -40px 0px" };
